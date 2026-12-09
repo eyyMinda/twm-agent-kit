@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "theme-workflow-manager": {
+      "type": "http",
+      "url": "https://theme-workflow-manager-mcp-server.vercel.app/mcp"
+    }
+  }
+}
