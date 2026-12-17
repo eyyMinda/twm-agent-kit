@@ -15,10 +15,11 @@ This store's theme is managed by Theme Workflow Manager. The store's rules, bran
 
 ## If the MCP server isn't available
 
-If `theme-workflow-manager` isn't connected, or it asks for authentication: **stop.** Tell the user to connect it (`/mcp` in Claude Code) and approve the agent in the Shopify admin. Don't edit files, create branches or push until it works.
+If `theme-workflow-manager` isn't connected, or it asks for authentication: **stop.** Tell the user to connect it (`/mcp` in Claude Code, `/mcps` in the grok terminal app, the MCP settings in Grok Build's desktop app) and approve the agent in the Shopify admin. Don't edit files, create branches or push until it works.
 
 ## Always, even before connecting
 
-- Never commit, push, merge or force-push to the production, staging or backup branches.
+- Never commit, push or force-push to the production, staging or backup branches.
+- Merge a pull request only when the user asks: your work branch into staging for the final preview, then staging into production once it's tested and confirmed (staging off: your work branch into production once its preview is approved). Never merge into backup.
 - Never publish a theme, push to a theme with Shopify CLI, or pick a theme ID.
 - Never put tokens, passwords or Theme Access credentials in files, commits, PRs or output.

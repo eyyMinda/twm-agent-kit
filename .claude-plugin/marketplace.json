@@ -8,7 +8,7 @@
       "name": "theme-workflow-manager",
       "source": "./plugins/claude",
       "description": "Connects your AI agent to Theme Workflow Manager, the Shopify app that keeps AI changes to themes in a tracked Git workflow. Requires the app on your store.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     }
   ]
 }
